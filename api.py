@@ -93,4 +93,6 @@ async def translate(req: Request):
 # Run locally (optional)
 if __name__ == "__main__":
     import uvicorn
+import utils.transport
+import utils.session
     uvicorn.run(app, host="0.0.0.0", port=8000)
